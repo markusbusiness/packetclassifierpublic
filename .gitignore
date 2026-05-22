@@ -1,0 +1,17 @@
+﻿# .gitignore
+###################################
+# CMake
+###################################
+/build/
+/CMakeFiles
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+###################################
+# Binaries
+###################################
+*.o
+*.a
+*.so
+example
